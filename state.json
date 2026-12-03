@@ -1,8 +1,9 @@
 {
-  "last_guid": "https://secure.runescape.com/m=news/room-for-runescape-free-trial--major-updates?oldschool=1",
-  "last_title": "Room For RuneScape? Free Trial & Major Updates!",
-  "last_link": "https://secure.runescape.com/m=news/room-for-runescape-free-trial--major-updates?oldschool=1",
+  "last_guid": "https://secure.runescape.com/m=news/new-player-mobile-updates?oldschool=1",
+  "last_title": "New Player Mobile Updates",
+  "last_link": "https://secure.runescape.com/m=news/new-player-mobile-updates?oldschool=1",
   "content_hashes": {
+    "https://secure.runescape.com/m=news/new-player-mobile-updates?oldschool=1": "cfdb60c08529542a8345d5cd0cf9430824de76a32584317d8ffa4c6ed0981a06",
     "https://secure.runescape.com/m=news/room-for-runescape-free-trial--major-updates?oldschool=1": "b2df189f24dc7a4c26082e6aa462d82d759f5fc3e1231f50692908247b27e582",
     "https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1": "82987aace6817861c14f6929dcbe2b7c7ada5ffc4024bfa4fefb3037b2d1d38e",
     "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1": "3477f1693b942e5da9ed129edd90c0c1eb94b450a05c2294f03bed27ae8b70b4",
@@ -16,8 +17,7 @@
     "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1": "23d791f7cbf1d7bc175106be9ba92b0bcc56290e8ea19073889d431a1183fcdb",
     "https://secure.runescape.com/m=news/the-reapers-raffle--hardcore-worlds?oldschool=1": "28e87806326979f8f04839a10a5475418cba165bcb6b35f17f6689cb8f159d82",
     "https://secure.runescape.com/m=news/quest-month-week-two--tfa-changes?oldschool=1": "a32d75cca25dccdb87eec5af0fa23e89d6c35e8a487b209b0ce734fc2cbe5643",
-    "https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1": "8325d75e9078f7f2fff31ad3849757473c6641d3f0a557490a58a576c874a63e",
-    "https://secure.runescape.com/m=news/name-release-begins-today?oldschool=1": "d54e944fed84e644160af38c9d5e42e81089c70be7b954a64f06c7faed30252d"
+    "https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1": "8325d75e9078f7f2fff31ad3849757473c6641d3f0a557490a58a576c874a63e"
   },
-  "updated_utc": "2026-12-02T15:00:15+00:00"
+  "updated_utc": "2026-12-03T17:12:45+00:00"
 }
