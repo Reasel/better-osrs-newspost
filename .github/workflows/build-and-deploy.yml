@@ -72,6 +72,8 @@ jobs:
       - name: Send ntfy notification
         if: success()
         env:
-          NTFY_TOPIC: OSRSNewsPost
+          NTFY_BASE: ${{ secrets.NTFY_BASE }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           SITE_URL: ${{ steps.deploy.outputs.page_url }}
         run: python scraper.py notify

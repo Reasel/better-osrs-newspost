@@ -36,8 +36,9 @@ NOTIFY_FILE = os.environ.get("NOTIFY_FILE", ".notify.json")
 CONTENT_CLASS = "news-article-content"
 USER_AGENT = "Mozilla/5.0 (BetterOSRSNewspost; personal-use newspost mirror)"
 
-NTFY_BASE = os.environ.get("NTFY_BASE", "https://ntfy.sh").rstrip("/")
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "OSRSNewsPost")
+NTFY_BASE = os.environ.get("NTFY_BASE", "").strip().rstrip("/")
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+NTFY_TOKEN = os.environ.get("NTFY_TOKEN", "").strip()
 # Base URL of the deployed mirror; used as the notification's "read" link.
 SITE_URL = os.environ.get("SITE_URL", "").strip()
 NOTIFY_ON_FIRST_RUN = os.environ.get("NOTIFY_ON_FIRST_RUN", "").lower() in (
@@ -358,6 +359,10 @@ def cmd_notify():
     if not os.path.exists(NOTIFY_FILE):
         print("No pending notification.")
         return
+    if not NTFY_BASE or not NTFY_TOPIC:
+        print("NTFY_BASE/NTFY_TOPIC not set; skipping notification.")
+        os.remove(NOTIFY_FILE)
+        return
     with open(NOTIFY_FILE, encoding="utf-8") as f:
         payload = json.load(f)
 
@@ -376,13 +381,19 @@ def cmd_notify():
         "Tags": tags,
         "Priority": "default",
     }
+    if NTFY_TOKEN:
+        headers["Authorization"] = f"Bearer {NTFY_TOKEN}"
     if read_url or post_link:
         headers["Click"] = read_url or post_link
 
     url = f"{NTFY_BASE}/{NTFY_TOPIC}"
-    resp = SESSION.post(url, data=body.encode("utf-8"), headers=headers, timeout=30)
-    resp.raise_for_status()
-    print(f"Sent ntfy to {url}: {heading} — {title}")
+    try:
+        resp = SESSION.post(url, data=body.encode("utf-8"), headers=headers, timeout=30)
+    except requests.RequestException as exc:
+        raise RuntimeError(f"ntfy publish failed: {type(exc).__name__}") from None
+    if not resp.ok:
+        raise RuntimeError(f"ntfy publish failed: HTTP {resp.status_code}")
+    print(f"Sent ntfy notification: {heading} — {title}")
     os.remove(NOTIFY_FILE)
 
 

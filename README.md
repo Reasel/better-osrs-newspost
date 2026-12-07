@@ -5,9 +5,8 @@ Actions cron job rebuilds the site every 3 hours, so a fresh post is ready by
 the time you wake up. You bookmark one URL on your phone; the newest post is
 always the homepage, with the two previous posts one tap away.
 
-When a brand-new post appears, it pushes a notification to
-[`ntfy.sh/OSRSNewsPost`](https://ntfy.sh/OSRSNewsPost) with a direct link — so
-you find out the moment the mirror updates instead of having to check.
+When a brand-new post appears, it can push an ntfy notification with a direct
+link — so you find out the moment the mirror updates instead of having to check.
 
 ## How it works
 
@@ -63,8 +62,9 @@ also `paths-ignore`d for `state.json` as a belt-and-suspenders guard.
    workflow** (the push in step 2 likely already triggered it).
 5. Bookmark `https://YOUR_USERNAME.github.io/better-osrs-newspost/` on your
    phone. On iOS/Android you can "Add to Home Screen" to make it feel like an app.
-6. Subscribe to the notification: install the **ntfy** app and subscribe to the
-   topic `OSRSNewsPost` (or open `https://ntfy.sh/OSRSNewsPost` in a browser).
+6. (Optional) Enable notifications: add `NTFY_BASE`, `NTFY_TOPIC`, and (if your
+   server requires auth) `NTFY_TOKEN` under **Settings → Secrets and variables →
+   Actions**, then subscribe to that topic in the **ntfy** app.
 
 That's it — no server, no cost. The cron (`0 */3 * * *`) keeps it within a few
 hours of any new post. Note GitHub may delay scheduled runs slightly during peak
@@ -100,8 +100,8 @@ nix-shell -p 'python3.withPackages(ps: with ps; [requests feedparser beautifulso
 - **Number of posts:** `NUM_POSTS` in `scraper.py` (or the env var of the same
   name; the workflow sets it to `15`).
 - **Schedule:** the `cron:` line in the workflow (times are UTC).
-- **ntfy topic:** `NTFY_TOPIC` env var (default `OSRSNewsPost`). Use a private
-  server with `NTFY_BASE`.
+- **ntfy notifications:** `NTFY_BASE`, `NTFY_TOPIC`, and optional `NTFY_TOKEN`
+  env vars (configured via GitHub Actions secrets; skipped if unset).
 - **Notification link:** points at the deployed mirror (`SITE_URL`, set
   automatically in CI from the Pages deploy URL); falls back to the original
   RuneScape post when `SITE_URL` is unset (e.g. local runs).
