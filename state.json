@@ -1,9 +1,10 @@
 {
-  "last_guid": "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
-  "last_title": "Game Status Information Centre",
-  "last_link": "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1",
+  "last_guid": "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1",
+  "last_title": "New Player Mobile Updates & More",
+  "last_link": "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1",
   "content_hashes": {
-    "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1": "d6570f5e13e11e32d73fa45309375248cc4e18a23c14c8588109ad66988c6d55",
+    "https://secure.runescape.com/m=news/new-player-mobile-updates--more?oldschool=1": "ff7640ee791e77de37dfb3f88f25ff1d9be8423ef6d2a7e46798bd9128bf198b",
+    "https://secure.runescape.com/m=news/game-status-information-centre?oldschool=1": "228c8ca4101076c5c9f1b84615d8fbed60ad22da863680ed25e2ea6deafb58cf",
     "https://secure.runescape.com/m=news/home-for-the-holidays?oldschool=1": "f3787dfa19ade1ac7c52073a6207cd078516a400f2dece9d663bad45bcd30511",
     "https://secure.runescape.com/m=news/gielinor-gazette---december-2026?oldschool=1": "f6de5505c28856d26630f07cf94a50c74b7c45e2cf702b47a3c252a1bf937809",
     "https://secure.runescape.com/m=news/new-player-mobile-updates?oldschool=1": "c1af052b0118d9dd3e7ae579cb0b48bba98c754a063a5ffbbcd76664af7d5e00",
@@ -16,8 +17,7 @@
     "https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1": "ec22f1346296f52e5b3d216207ec6744d56cf29231c1a558e93c8892a491348f",
     "https://secure.runescape.com/m=news/quest-month-week-3--tfa-practice-mode?oldschool=1": "afb341682ea7cdb08ffbe1eefd2dce06aa88d9aed45f6b2357debae98a0a9380",
     "https://secure.runescape.com/m=news/melvor-idle-2-a-runescape-adventure---early-access-out-now?oldschool=1": "7e9603b0067c1562a4792895ece5bf91cadc63818ed8e625cf741856e62bb1fb",
-    "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1": "c5f2d82825847352290c16c8e2bf9eb10df71ead18ea05e26069a001045a5b19",
-    "https://secure.runescape.com/m=news/the-reapers-raffle--hardcore-worlds?oldschool=1": "28e87806326979f8f04839a10a5475418cba165bcb6b35f17f6689cb8f159d82"
+    "https://secure.runescape.com/m=news/jagex-accounts-now-required-heres-what-to-do?oldschool=1": "c5f2d82825847352290c16c8e2bf9eb10df71ead18ea05e26069a001045a5b19"
   },
-  "updated_utc": "2026-12-09T04:00:21+00:00"
+  "updated_utc": "2026-12-09T17:47:44+00:00"
 }
